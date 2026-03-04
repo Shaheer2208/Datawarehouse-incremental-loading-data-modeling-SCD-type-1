@@ -1,0 +1,1 @@
+# Datawarehouse-incremental-loading-data-modeling-SCD-type-1
